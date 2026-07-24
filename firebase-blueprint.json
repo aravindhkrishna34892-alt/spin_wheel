@@ -1,0 +1,37 @@
+{
+  "entities": {
+    "appState": {
+      "title": "AppState",
+      "description": "Central single data storage for all users sharing student list, groups, and allocation config",
+      "properties": {
+        "students": {
+          "type": "array",
+          "description": "List of all registered students"
+        },
+        "groups": {
+          "type": "array",
+          "description": "List of all created groups and their member assignments"
+        },
+        "config": {
+          "type": "object",
+          "description": "Global application configuration settings"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO timestamp of last update"
+        }
+      },
+      "required": [
+        "students",
+        "groups",
+        "config"
+      ]
+    }
+  },
+  "firestore": {
+    "/app_data/{docId}": {
+      "schema": "appState",
+      "description": "Single central document holding global shared app state for all students and admin"
+    }
+  }
+}

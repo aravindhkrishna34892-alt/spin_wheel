@@ -1,0 +1,6 @@
+{
+  "name": "Student Group Divider",
+  "description": "Divide student lists into balanced random groups with seed reproducibility, manual drag/move adjustments, lock constraints, and multi-format exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
